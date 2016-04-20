@@ -1,4 +1,4 @@
-# Install
+## Install
 
 - Install the Java version 8 or later
 - Install the Tomcat 8.0 or later
@@ -8,7 +8,7 @@
 - The Tomcat webapps directory of, put the knowledge.war (war is ready to use is deployed)
 
 
-# Initial setting [Register of administrator user]
+## Initial setting [Register of administrator user]
 
 - please go to http:// [IP]:[port]/knowledge
     - ex) "http://localhost:8080/knowledge"
@@ -19,7 +19,7 @@
 - Sign in with the registered new administrator, to open the management screen of the user again "config" → "users"
 - You will remove the setup for the administrator user
 
-# How to add a user
+## How to add a user
 
 - Additional user I Choose from the following three methods
     - administrator user management → administrator user registration
